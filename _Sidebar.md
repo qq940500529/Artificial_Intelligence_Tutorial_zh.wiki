@@ -105,6 +105,10 @@
 
 &emsp;&emsp;[11_调试](11_调试)
 
+&emsp;&emsp;[12_命令行](12_命令行)
+
+&emsp;&emsp;[13_虚拟环境](13_虚拟环境)
+
 </details>
 
 </details>

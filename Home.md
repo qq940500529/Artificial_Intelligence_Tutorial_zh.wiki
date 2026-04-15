@@ -23,246 +23,246 @@
 
 ### 📚 01_数学基础
 
-<details><summary><strong>📂 <a href="01_代数与方程">01_代数与方程</a></strong> (5 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_代数与方程">01_代数与方程</a></strong> (5 个知识点)</summary>
 
-- [01_一元二次方程](01_一元二次方程)
-- [02_不等式与绝对值](02_不等式与绝对值)
-- [03_方程组与代数变形](03_方程组与代数变形)
-- [04_幂运算与根式](04_幂运算与根式)
-- [05_不等式证明](05_不等式证明)
-
-</details>
-
-<details><summary><strong>📂 <a href="02_函数与图像">02_函数与图像</a></strong> (5 个知识点)</summary>
-
-- [01_定义域与值域](01_定义域与值域)
-- [02_单调性与奇偶性](02_单调性与奇偶性)
-- [03_周期性与对称性](03_周期性与对称性)
-- [04_图像平移与变换](04_图像平移与变换)
-- [05_反函数与复合函数](05_反函数与复合函数)
+- [01_一元二次方程](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_一元二次方程)
+- [02_不等式与绝对值](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_不等式与绝对值)
+- [03_方程组与代数变形](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_方程组与代数变形)
+- [04_幂运算与根式](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_幂运算与根式)
+- [05_不等式证明](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/05_不等式证明)
 
 </details>
 
-<details><summary><strong>📂 <a href="03_指数与对数">03_指数与对数</a></strong> (5 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_函数与图像">02_函数与图像</a></strong> (5 个知识点)</summary>
 
-- [01_指数运算律](01_指数运算律)
-- [02_对数运算律](02_对数运算律)
-- [03_指数对数互化](03_指数对数互化)
-- [04_指数函数](04_指数函数)
-- [05_对数函数](05_对数函数)
-
-</details>
-
-<details><summary><strong>📂 <a href="04_数列">04_数列</a></strong> (4 个知识点)</summary>
-
-- [01_等差数列](01_等差数列)
-- [02_等比数列](02_等比数列)
-- [03_递推与求和](03_递推与求和)
-- [04_数列极限初步](04_数列极限初步)
+- [01_定义域与值域](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_定义域与值域)
+- [02_单调性与奇偶性](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_单调性与奇偶性)
+- [03_周期性与对称性](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_周期性与对称性)
+- [04_图像平移与变换](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_图像平移与变换)
+- [05_反函数与复合函数](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/05_反函数与复合函数)
 
 </details>
 
-<details><summary><strong>📂 <a href="05_三角函数">05_三角函数</a></strong> (5 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_指数与对数">03_指数与对数</a></strong> (5 个知识点)</summary>
 
-- [01_弧度与三角比](01_弧度与三角比)
-- [02_三角函数图像](02_三角函数图像)
-- [03_常用恒等变换](03_常用恒等变换)
-- [04_正弦定理与余弦定理](04_正弦定理与余弦定理)
-- [05_解三角形](05_解三角形)
-
-</details>
-
-<details><summary><strong>📂 <a href="06_向量">06_向量</a></strong> (5 个知识点)</summary>
-
-- [01_向量表示与运算](01_向量表示与运算)
-- [02_数量积](02_数量积)
-- [03_向量坐标化](03_向量坐标化)
-- [04_线性组合与线性相关初步](04_线性组合与线性相关初步)
-- [05_向量应用与几何](05_向量应用与几何)
+- [01_指数运算律](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_指数运算律)
+- [02_对数运算律](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_对数运算律)
+- [03_指数对数互化](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_指数对数互化)
+- [04_指数函数](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_指数函数)
+- [05_对数函数](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/05_对数函数)
 
 </details>
 
-<details><summary><strong>📂 <a href="07_解析几何">07_解析几何</a></strong> (5 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_数列">04_数列</a></strong> (4 个知识点)</summary>
 
-- [01_直线方程](01_直线方程)
-- [02_圆与二次曲线](02_圆与二次曲线)
-- [03_距离与面积公式](03_距离与面积公式)
-- [04_轨迹问题](04_轨迹问题)
-- [05_参数方程初步](05_参数方程初步)
-
-</details>
-
-<details><summary><strong>📂 <a href="08_排列组合">08_排列组合</a></strong> (4 个知识点)</summary>
-
-- [01_加法乘法原理](01_加法乘法原理)
-- [02_排列组合公式](02_排列组合公式)
-- [03_二项式定理初步](03_二项式定理初步)
-- [04_常见计数模型](04_常见计数模型)
+- [01_等差数列](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_等差数列)
+- [02_等比数列](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_等比数列)
+- [03_递推与求和](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_递推与求和)
+- [04_数列极限初步](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_数列极限初步)
 
 </details>
 
-<details><summary><strong>📂 <a href="09_概率基础">09_概率基础</a></strong> (5 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/05_三角函数">05_三角函数</a></strong> (5 个知识点)</summary>
 
-- [01_古典概率](01_古典概率)
-- [02_条件概率](02_条件概率)
-- [03_独立事件](03_独立事件)
-- [04_全概率公式与贝叶斯公式](04_全概率公式与贝叶斯公式)
-- [05_随机变量初步](05_随机变量初步)
-
-</details>
-
-<details><summary><strong>📂 <a href="10_统计基础">10_统计基础</a></strong> (5 个知识点)</summary>
-
-- [01_平均数中位数众数](01_平均数中位数众数)
-- [02_方差与标准差](02_方差与标准差)
-- [03_统计图表](03_统计图表)
-- [04_抽样方法](04_抽样方法)
-- [05_回归分析初步](05_回归分析初步)
+- [01_弧度与三角比](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_弧度与三角比)
+- [02_三角函数图像](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_三角函数图像)
+- [03_常用恒等变换](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_常用恒等变换)
+- [04_正弦定理与余弦定理](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_正弦定理与余弦定理)
+- [05_解三角形](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/05_解三角形)
 
 </details>
 
-<details><summary><strong>📂 <a href="11_集合与逻辑">11_集合与逻辑</a></strong> (4 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/06_向量">06_向量</a></strong> (5 个知识点)</summary>
 
-- [01_集合运算](01_集合运算)
-- [02_命题与逻辑连接词](02_命题与逻辑连接词)
-- [03_充分条件与必要条件](03_充分条件与必要条件)
-- [04_量词与反证法](04_量词与反证法)
-
-</details>
-
-<details><summary><strong>📂 <a href="12_导数初步">12_导数初步</a></strong> (5 个知识点)</summary>
-
-- [01_导数概念](01_导数概念)
-- [02_基本求导法则](02_基本求导法则)
-- [03_复合函数求导](03_复合函数求导)
-- [04_单调性与最值](04_单调性与最值)
-- [05_导数应用](05_导数应用)
+- [01_向量表示与运算](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_向量表示与运算)
+- [02_数量积](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_数量积)
+- [03_向量坐标化](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_向量坐标化)
+- [04_线性组合与线性相关初步](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_线性组合与线性相关初步)
+- [05_向量应用与几何](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/05_向量应用与几何)
 
 </details>
 
-<details><summary><strong>📂 <a href="13_立体几何与空间想象">13_立体几何与空间想象</a></strong> (4 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/07_解析几何">07_解析几何</a></strong> (5 个知识点)</summary>
 
-- [01_空间点线面关系](01_空间点线面关系)
-- [02_几何体与截面](02_几何体与截面)
-- [03_空间向量直觉](03_空间向量直觉)
-- [04_表面积与体积](04_表面积与体积)
+- [01_直线方程](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_直线方程)
+- [02_圆与二次曲线](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_圆与二次曲线)
+- [03_距离与面积公式](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_距离与面积公式)
+- [04_轨迹问题](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_轨迹问题)
+- [05_参数方程初步](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/05_参数方程初步)
+
+</details>
+
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/08_排列组合">08_排列组合</a></strong> (4 个知识点)</summary>
+
+- [01_加法乘法原理](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_加法乘法原理)
+- [02_排列组合公式](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_排列组合公式)
+- [03_二项式定理初步](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_二项式定理初步)
+- [04_常见计数模型](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_常见计数模型)
+
+</details>
+
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/09_概率基础">09_概率基础</a></strong> (5 个知识点)</summary>
+
+- [01_古典概率](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_古典概率)
+- [02_条件概率](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_条件概率)
+- [03_独立事件](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_独立事件)
+- [04_全概率公式与贝叶斯公式](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_全概率公式与贝叶斯公式)
+- [05_随机变量初步](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/05_随机变量初步)
+
+</details>
+
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/10_统计基础">10_统计基础</a></strong> (5 个知识点)</summary>
+
+- [01_平均数中位数众数](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_平均数中位数众数)
+- [02_方差与标准差](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_方差与标准差)
+- [03_统计图表](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_统计图表)
+- [04_抽样方法](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_抽样方法)
+- [05_回归分析初步](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/05_回归分析初步)
+
+</details>
+
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/11_集合与逻辑">11_集合与逻辑</a></strong> (4 个知识点)</summary>
+
+- [01_集合运算](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_集合运算)
+- [02_命题与逻辑连接词](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_命题与逻辑连接词)
+- [03_充分条件与必要条件](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_充分条件与必要条件)
+- [04_量词与反证法](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_量词与反证法)
+
+</details>
+
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/12_导数初步">12_导数初步</a></strong> (5 个知识点)</summary>
+
+- [01_导数概念](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_导数概念)
+- [02_基本求导法则](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_基本求导法则)
+- [03_复合函数求导](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_复合函数求导)
+- [04_单调性与最值](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_单调性与最值)
+- [05_导数应用](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/05_导数应用)
+
+</details>
+
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/13_立体几何与空间想象">13_立体几何与空间想象</a></strong> (4 个知识点)</summary>
+
+- [01_空间点线面关系](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_空间点线面关系)
+- [02_几何体与截面](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_几何体与截面)
+- [03_空间向量直觉](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_空间向量直觉)
+- [04_表面积与体积](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_表面积与体积)
 
 </details>
 
 
 ### 📚 02_英语基础
 
-<details><summary><strong>📂 <a href="01_技术词汇">01_技术词汇</a></strong> (4 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_技术词汇">01_技术词汇</a></strong> (4 个知识点)</summary>
 
-- [01_数学英文词汇](01_数学英文词汇)
-- [02_编程英文词汇](02_编程英文词汇)
-- [03_人工智能英文词汇](03_人工智能英文词汇)
-- [04_机器学习常用术语](04_机器学习常用术语)
-
-</details>
-
-<details><summary><strong>📂 <a href="02_阅读报错信息">02_阅读报错信息</a></strong> (4 个知识点)</summary>
-
-- [01_定位关键词](01_定位关键词)
-- [02_理解堆栈信息](02_理解堆栈信息)
-- [03_搜索报错](03_搜索报错)
-- [04_常见报错模式归纳](04_常见报错模式归纳)
+- [01_数学英文词汇](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_数学英文词汇)
+- [02_编程英文词汇](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_编程英文词汇)
+- [03_人工智能英文词汇](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_人工智能英文词汇)
+- [04_机器学习常用术语](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_机器学习常用术语)
 
 </details>
 
-<details><summary><strong>📂 <a href="03_阅读文档">03_阅读文档</a></strong> (4 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_阅读报错信息">02_阅读报错信息</a></strong> (4 个知识点)</summary>
 
-- [01_抓取文档结构](01_抓取文档结构)
-- [02_理解参数与返回值](02_理解参数与返回值)
-- [03_提炼示例代码](03_提炼示例代码)
-- [04_开源项目文档导航](04_开源项目文档导航)
+- [01_定位关键词](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_定位关键词)
+- [02_理解堆栈信息](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_理解堆栈信息)
+- [03_搜索报错](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_搜索报错)
+- [04_常见报错模式归纳](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_常见报错模式归纳)
 
 </details>
 
-<details><summary><strong>📂 <a href="04_总结与记笔记">04_总结与记笔记</a></strong> (4 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_阅读文档">03_阅读文档</a></strong> (4 个知识点)</summary>
 
-- [01_双语术语卡片](01_双语术语卡片)
-- [02_章节摘要](02_章节摘要)
-- [03_问题清单](03_问题清单)
-- [04_知识管理工具](04_知识管理工具)
+- [01_抓取文档结构](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_抓取文档结构)
+- [02_理解参数与返回值](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_理解参数与返回值)
+- [03_提炼示例代码](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_提炼示例代码)
+- [04_开源项目文档导航](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_开源项目文档导航)
+
+</details>
+
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_总结与记笔记">04_总结与记笔记</a></strong> (4 个知识点)</summary>
+
+- [01_双语术语卡片](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_双语术语卡片)
+- [02_章节摘要](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_章节摘要)
+- [03_问题清单](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_问题清单)
+- [04_知识管理工具](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_知识管理工具)
 
 </details>
 
 
 ### 📚 03_信息素养
 
-<details><summary><strong>📂 <a href="01_文件与文件夹管理">01_文件与文件夹管理</a></strong> (4 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_文件与文件夹管理">01_文件与文件夹管理</a></strong> (4 个知识点)</summary>
 
-- [01_路径与扩展名](01_路径与扩展名)
-- [02_命名规范](02_命名规范)
-- [03_版本备份](03_版本备份)
-- [04_压缩与归档](04_压缩与归档)
-
-</details>
-
-<details><summary><strong>📂 <a href="02_搜索与资料检索">02_搜索与资料检索</a></strong> (4 个知识点)</summary>
-
-- [01_关键词设计](01_关键词设计)
-- [02_可信来源判断](02_可信来源判断)
-- [03_检索记录](03_检索记录)
-- [04_学术搜索与论文获取](04_学术搜索与论文获取)
+- [01_路径与扩展名](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_路径与扩展名)
+- [02_命名规范](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_命名规范)
+- [03_版本备份](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_版本备份)
+- [04_压缩与归档](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_压缩与归档)
 
 </details>
 
-<details><summary><strong>📂 <a href="03_表格与数据处理">03_表格与数据处理</a></strong> (4 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_搜索与资料检索">02_搜索与资料检索</a></strong> (4 个知识点)</summary>
 
-- [01_数据录入规范](01_数据录入规范)
-- [02_排序与筛选](02_排序与筛选)
-- [03_基础公式](03_基础公式)
-- [04_数据透视与可视化](04_数据透视与可视化)
+- [01_关键词设计](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_关键词设计)
+- [02_可信来源判断](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_可信来源判断)
+- [03_检索记录](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_检索记录)
+- [04_学术搜索与论文获取](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_学术搜索与论文获取)
 
 </details>
 
-<details><summary><strong>📂 <a href="04_逻辑与问题拆解">04_逻辑与问题拆解</a></strong> (4 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_表格与数据处理">03_表格与数据处理</a></strong> (4 个知识点)</summary>
 
-- [01_输入输出分析](01_输入输出分析)
-- [02_步骤分解](02_步骤分解)
-- [03_边界情况](03_边界情况)
-- [04_流程图与伪代码](04_流程图与伪代码)
+- [01_数据录入规范](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_数据录入规范)
+- [02_排序与筛选](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_排序与筛选)
+- [03_基础公式](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_基础公式)
+- [04_数据透视与可视化](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_数据透视与可视化)
+
+</details>
+
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_逻辑与问题拆解">04_逻辑与问题拆解</a></strong> (4 个知识点)</summary>
+
+- [01_输入输出分析](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_输入输出分析)
+- [02_步骤分解](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_步骤分解)
+- [03_边界情况](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_边界情况)
+- [04_流程图与伪代码](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_流程图与伪代码)
 
 </details>
 
 
 ### 📚 04_科学思维
 
-<details><summary><strong>📂 <a href="01_变量与控制">01_变量与控制</a></strong> (4 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_变量与控制">01_变量与控制</a></strong> (4 个知识点)</summary>
 
-- [01_自变量与因变量](01_自变量与因变量)
-- [02_控制变量](02_控制变量)
-- [03_干扰因素](03_干扰因素)
-- [04_实验设计入门](04_实验设计入门)
-
-</details>
-
-<details><summary><strong>📂 <a href="02_观察与假设">02_观察与假设</a></strong> (4 个知识点)</summary>
-
-- [01_现象记录](01_现象记录)
-- [02_提出假设](02_提出假设)
-- [03_验证思路](03_验证思路)
-- [04_假说检验思路](04_假说检验思路)
+- [01_自变量与因变量](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_自变量与因变量)
+- [02_控制变量](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_控制变量)
+- [03_干扰因素](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_干扰因素)
+- [04_实验设计入门](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_实验设计入门)
 
 </details>
 
-<details><summary><strong>📂 <a href="03_相关与因果">03_相关与因果</a></strong> (4 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_观察与假设">02_观察与假设</a></strong> (4 个知识点)</summary>
 
-- [01_相关关系](01_相关关系)
-- [02_因果关系](02_因果关系)
-- [03_伪相关案例](03_伪相关案例)
-- [04_辛普森悖论与混杂](04_辛普森悖论与混杂)
+- [01_现象记录](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_现象记录)
+- [02_提出假设](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_提出假设)
+- [03_验证思路](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_验证思路)
+- [04_假说检验思路](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_假说检验思路)
 
 </details>
 
-<details><summary><strong>📂 <a href="04_图表与证据">04_图表与证据</a></strong> (4 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_相关与因果">03_相关与因果</a></strong> (4 个知识点)</summary>
 
-- [01_图表解读](01_图表解读)
-- [02_证据强弱](02_证据强弱)
-- [03_结论表达](03_结论表达)
-- [04_数据可视化基础](04_数据可视化基础)
+- [01_相关关系](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_相关关系)
+- [02_因果关系](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_因果关系)
+- [03_伪相关案例](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_伪相关案例)
+- [04_辛普森悖论与混杂](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_辛普森悖论与混杂)
+
+</details>
+
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_图表与证据">04_图表与证据</a></strong> (4 个知识点)</summary>
+
+- [01_图表解读](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_图表解读)
+- [02_证据强弱](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_证据强弱)
+- [03_结论表达](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_结论表达)
+- [04_数据可视化基础](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_数据可视化基础)
 
 </details>
 
@@ -273,16 +273,16 @@
 
 ### 📚 01_开发环境与技术英语
 
-<details><summary><strong>📂 <a href="01_编程语言基础">01_编程语言基础</a></strong> (8 个知识点)</summary>
+<details><summary><strong>📂 <a href="/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_编程语言基础">01_编程语言基础</a></strong> (8 个知识点)</summary>
 
-- [01_变量与数据类型](01_变量与数据类型)
-- [02_条件与循环](02_条件与循环)
-- [03_函数与模块](03_函数与模块)
-- [04_列表推导与生成器](04_列表推导与生成器)
-- [05_异常处理](05_异常处理)
-- [06_装饰器与上下文管理器](06_装饰器与上下文管理器)
-- [07_文件操作与IO](07_文件操作与IO)
-- [08_类型提示与静态检查](08_类型提示与静态检查)
+- [01_变量与数据类型](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/01_变量与数据类型)
+- [02_条件与循环](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/02_条件与循环)
+- [03_函数与模块](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/03_函数与模块)
+- [04_列表推导与生成器](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/04_列表推导与生成器)
+- [05_异常处理](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/05_异常处理)
+- [06_装饰器与上下文管理器](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/06_装饰器与上下文管理器)
+- [07_文件操作与IO](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/07_文件操作与IO)
+- [08_类型提示与静态检查](/qq940500529/Artificial_Intelligence_Tutorial_zh/wiki/08_类型提示与静态检查)
 
 </details>
 

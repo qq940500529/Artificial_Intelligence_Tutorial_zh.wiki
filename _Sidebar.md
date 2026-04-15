@@ -101,6 +101,10 @@
 
 &emsp;&emsp;[09_Python内存模型与性能](09_Python内存模型与性能)
 
+&emsp;&emsp;[10_元编程与高级特性](10_元编程与高级特性)
+
+&emsp;&emsp;[11_调试](11_调试)
+
 </details>
 
 </details>

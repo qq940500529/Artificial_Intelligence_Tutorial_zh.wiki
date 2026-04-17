@@ -109,6 +109,12 @@
 
 &emsp;&emsp;[13_虚拟环境](13_虚拟环境)
 
+&emsp;&emsp;[14_包管理](14_包管理)
+
+&emsp;&emsp;[15_版本控制](15_版本控制)
+
+&emsp;&emsp;[16_Jupyter Notebook与交互式开发](16_Jupyter Notebook与交互式开发)
+
 </details>
 
 </details>

@@ -115,6 +115,10 @@
 
 &emsp;&emsp;[16_Jupyter Notebook与交互式开发](16_Jupyter Notebook与交互式开发)
 
+&emsp;&emsp;[17_阅读英文文档与技术资料](17_阅读英文文档与技术资料)
+
+&emsp;&emsp;[18_Python项目实践](18_Python项目实践)
+
 </details>
 
 </details>

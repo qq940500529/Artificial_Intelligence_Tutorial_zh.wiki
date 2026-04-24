@@ -121,6 +121,13 @@
 
 </details>
 
+<details>
+<summary>&emsp;📚 02_数学基础</summary>
+
+&emsp;&emsp;[01_线性代数](01_线性代数)
+
+</details>
+
 </details>
 
 <details>
